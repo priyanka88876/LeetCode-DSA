@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0045-jump-game-ii) |
 ## Recursion
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0045-jump-game-ii) |
 ## Two Pointers
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 ## Greedy
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -145,4 +149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0037-sudoku-solver) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
