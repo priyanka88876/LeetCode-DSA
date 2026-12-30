@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0052-n-queens-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/priyanka88876/LeetCode-DSA/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
